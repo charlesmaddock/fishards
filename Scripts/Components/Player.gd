@@ -21,7 +21,7 @@ var _preferred_team: String
 var _is_OP: bool
 var _speed_modifiers: Array
 var _default_speed: float = 1.0 
-var _cloned_from_id: int
+var _cloned_from_id: int = -1
 var _rank: int = -1
 var _rotation_speed: float = PI # rad/s
 var is_grabbed: bool
